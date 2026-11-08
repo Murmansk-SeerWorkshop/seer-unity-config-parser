@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    uses: Murmansk-Seer/.github/.github/workflows/sync-identical-reusable.yml@4cd1383f6dfe47e0a92072c687ab32dce130753c
+    uses: Murmansk-SeerWorkshop/.github/.github/workflows/sync-identical-reusable.yml@f35b5893ba809d6bdb3eb5f5652c4950e497b609
     with:
-      implementation_ref: 4cd1383f6dfe47e0a92072c687ab32dce130753c
+      implementation_ref: f35b5893ba809d6bdb3eb5f5652c4950e497b609
       dry_run: ${{ inputs.dry_run == true }}
