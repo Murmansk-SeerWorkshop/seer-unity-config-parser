@@ -1,6 +1,7 @@
 import { sendTextMessage } from '../utils/feishu'
 import { existsSync } from 'node:fs'
 import { saveAsJson } from '../utils/ConfigParserTemplate'
+import { parseOrRetire } from './retired-tables'
 
 import { parseMonstersConfig } from '../bytes2json/monsters'
 import { parseBuffConfig } from '../bytes2json/buff'
@@ -265,13 +266,13 @@ safeRun('autocardBuff', () => {
   parseAutocardBuffConfig('./ConfigPackage/export/autocardBuff.bytes')
 })
 safeRun('autocardCondition', () => {
-  parseAutocardConditionConfig('./ConfigPackage/export/autocardCondition.bytes')
+  parseOrRetire('autocardCondition', './ConfigPackage/export/autocardCondition.bytes', './ConfigPackage/pgame_configs_bytes', parseAutocardConditionConfig)
 })
 safeRun('autocardContent', () => {
   parseAutocardContentConfig('./ConfigPackage/export/autocardContent.bytes')
 })
 safeRun('autocardEffect', () => {
-  parseAutocardEffectConfig('./ConfigPackage/export/autocardEffect.bytes')
+  parseOrRetire('autocardEffect', './ConfigPackage/export/autocardEffect.bytes', './ConfigPackage/pgame_configs_bytes', parseAutocardEffectConfig)
 })
 safeRun('autocardEffectIconDes', () => {
   parseAutocardEffectIconDesConfig(
@@ -285,7 +286,7 @@ safeRun('autocardPlayer', () => {
   parseAutocardPlayerConfig('./ConfigPackage/export/autocardPlayer.bytes')
 })
 safeRun('autoCardRecom', () => {
-  parseAutoCardRecomConfig('./ConfigPackage/export/autoCardRecom.bytes')
+  parseOrRetire('autoCardRecom', './ConfigPackage/export/autoCardRecom.bytes', './ConfigPackage/pgame_configs_bytes', parseAutoCardRecomConfig)
 })
 safeRun('autocardRole', () => {
   parseAutocardRoleConfig('./ConfigPackage/export/autocardRole.bytes')
@@ -576,7 +577,7 @@ safeRun('aurumEndgameOptionsConfig', () =>
   ),
 )
 safeRun('autoCardbook', () =>
-  parseAutoCardbookConfig('./ConfigPackage/export/autoCardbook.bytes'),
+  parseOrRetire('autoCardbook', './ConfigPackage/export/autoCardbook.bytes', './ConfigPackage/pgame_configs_bytes', parseAutoCardbookConfig),
 )
 if (existsSync('./ConfigPackage/export/autoCardBuffWiki.bytes')) {
   safeRun('autoCardBuffWiki', () =>
