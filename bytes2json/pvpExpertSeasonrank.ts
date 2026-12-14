@@ -13,6 +13,8 @@ export interface IPvpExpertSeasonrankInfo {
   score1: number
   score2: number
   score3: number
+  sort: number
+  type: number
   time: string
   winrate1: number
   winrate2: number
@@ -31,7 +33,9 @@ const pvpExpertSeasonrankInfoSchema: FieldSchema = [
   ['score1', int()],
   ['score2', int()],
   ['score3', int()],
+  ['sort', int()],
   ['time', text()],
+  ['type', int()],
   ['winrate1', int()],
   ['winrate2', int()],
   ['winrate3', int()],
@@ -45,4 +49,5 @@ export const parsePvpExpertSeasonrankConfig = createSimpleListParser<
   outputPath: './json/pvp_expert_seasonrank.json',
   dataKey: 'data',
   itemSchema: pvpExpertSeasonrankInfoSchema,
+  requireCompleteInput: true,
 })

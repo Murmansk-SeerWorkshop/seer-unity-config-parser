@@ -16,6 +16,8 @@ export interface IAutocardBuffInfo {
   IsBfBattleEffect: number
   IsColdWaveEffect: number
   IsGrowthEffect: number
+  IsManifestEffect: number
+  IsSelect: number
 }
 
 export interface AutocardBuffConfig {
@@ -27,7 +29,9 @@ const autocardBuffInfoSchema: FieldSchema = [
   ['IsColdWaveEffect', int()],
   ['IsDeathEffect', int()],
   ['IsGrowthEffect', int()],
+  ['IsManifestEffect', int()],
   ['IsPlaceEffect', int()],
+  ['IsSelect', int()],
   ['buffDes', text()],
   ['buffObject', text()],
   ['buffParam', text()],
@@ -43,4 +47,5 @@ export const parseAutocardBuffConfig = createSimpleListParser<
   outputPath: './json/autocardBuff.json',
   dataKey: 'data',
   itemSchema: autocardBuffInfoSchema,
+  requireCompleteInput: true,
 })

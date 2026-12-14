@@ -20,6 +20,8 @@ export interface IAutocardSeasonInfo {
   scorereward4: string
   scorereward5: string
   scorereward6: string
+  seasoncoin: string
+  seasonicon: string
   seasonreward1: string
   seasonreward2: string
   seasonreward3: string
@@ -47,6 +49,8 @@ const autocardSeasonInfoSchema: FieldSchema = [
   ['scorereward4', text()],
   ['scorereward5', text()],
   ['scorereward6', text()],
+  ['seasoncoin', text()],
+  ['seasonicon', text()],
   ['seasonreward1', text()],
   ['seasonreward2', text()],
   ['seasonreward3', text()],
@@ -63,4 +67,5 @@ export const parseAutocardSeasonConfig = createSimpleListParser<
   outputPath: './json/autocardSeason.json',
   dataKey: 'data',
   itemSchema: autocardSeasonInfoSchema,
+  requireCompleteInput: true,
 })
