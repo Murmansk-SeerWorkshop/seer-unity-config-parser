@@ -6,6 +6,7 @@ import YooManifestParser from "./YooManifestParser";
 import { requestWithRetry } from "./network";
 
 export default class YooVersionManager {
+  private officialBytes?: Buffer;
   constructor(
     private packageName: string,
     private remotePath: string,
@@ -40,13 +41,20 @@ export default class YooVersionManager {
   }
 
   async getRemoteManifest(): Promise<Manifest> {
-    const version = await this.getRemoteVersion();
+    this.officialBytes = undefined;
+    const version = (await this.getRemoteVersion()).trim();
+    if (!/^\d{14}$/.test(version)) throw new Error("Invalid official package version");
     const bytesUrl = new URL(
       `PackageManifest_${this.packageName}_${version}.bytes`,
       this.remotePath
     ).href;
     const res = await requestWithRetry<ArrayBuffer>(axios, { url: bytesUrl, responseType: "arraybuffer" });
-    return this.simplifyManifest(this.manifestFactory(Buffer.from(res.data)));
+    const parsed = this.manifestFactory(Buffer.from(res.data));
+    if (parsed.PackageName !== this.packageName || parsed.PackageVersion !== version.trim()) {
+      throw new Error("Official manifest package or version mismatch");
+    }
+    this.officialBytes = Buffer.from(res.data);
+    return this.simplifyManifest(parsed);
   }
 
   loadLocalManifest(): Manifest {
@@ -60,6 +68,7 @@ export default class YooVersionManager {
   }
 
   saveManifestToLocal(manifest: Manifest) {
+    if (!this.officialBytes) throw new Error("Official manifest bytes unavailable");
     const dir = path.dirname(this.manifestFilePath);
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
     const serializable = {
@@ -70,9 +79,10 @@ export default class YooVersionManager {
       this.manifestFilePath,
       JSON.stringify(serializable, null, 2)
     );
+    fs.writeFileSync(path.join(dir, `PackageManifest_${this.packageName}.bytes`), this.officialBytes);
   }
 
-  async generateUpdateManifest(): Promise<Manifest | null> {
+  async generateUpdateManifest(): Promise<{ changes: Manifest; full: Manifest }> {
     const remote = await this.getRemoteManifest();
     const local = this.loadLocalManifest();
     const updateItems = new Map<string, ManifestItem>();
@@ -80,9 +90,7 @@ export default class YooVersionManager {
       const l = local.items.get(k);
       if (!l || l.fileHash !== r.fileHash || !fs.existsSync(k)) updateItems.set(k, r);
     }
-    return updateItems.size > 0
-      ? { version: remote.version, items: updateItems }
-      : null;
+    return { changes: { version: remote.version, items: updateItems }, full: remote };
   }
 
   private simplifyManifest(data: PackageManifest): Manifest {

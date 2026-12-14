@@ -113,6 +113,18 @@ test("manifest download failure never starts resources or saves state", async ()
   assert.equal(saved, 0);
 });
 
+test("unchanged bundles still save the complete official manifest", async () => {
+  const full = { version: "20270101000000", items: new Map([["bundle", {fileHash: "abc"}]]) };
+  let saved: unknown;
+  const manager = {
+    generateUpdateManifest: async () => ({changes: {version: full.version, items: new Map()}, full}),
+    saveManifestToLocal: (value: unknown) => { saved = value; },
+  } as unknown as YooVersionManager;
+  const downloader = { downloads: async () => { throw new Error("unexpected download"); } } as unknown as Downloader;
+  await new Updater("test", "test", manager, downloader).update();
+  assert.equal(saved, full);
+});
+
 test("version and manifest requests both use bounded retry", async (t) => {
   let versionRequests = 0, manifestRequests = 0;
   const server = createServer((req, res) => {
@@ -125,7 +137,7 @@ test("version and manifest requests both use bounded retry", async (t) => {
   t.after(() => server.close());
   const port = (server.address() as { port: number }).port;
   const manager = new YooVersionManager("DefaultPackage", `http://127.0.0.1:${port}/`, "unused", () => (
-    { PackageVersion: "20261016152125", BundleList: [] } as any
+    { PackageName: "DefaultPackage", PackageVersion: "20261016152125", BundleList: [] } as any
   ));
   assert.equal((await manager.getRemoteManifest()).version, "20261016152125");
   assert.equal(versionRequests, 3);
@@ -162,7 +174,7 @@ test("failed download preserves existing file and does not advance manifest", as
   t.after(() => server.close());
   const port = (server.address() as { port: number }).port;
   const manager = {
-    generateUpdateManifest: async () => ({ version: "new", items: new Map([[filename, { remoteFilename: `http://127.0.0.1:${port}`, fileHash: "0".repeat(32) }]]) }),
+    generateUpdateManifest: async () => ({ changes: { version: "new", items: new Map([[filename, { remoteFilename: `http://127.0.0.1:${port}`, fileHash: "0".repeat(32) }]]) }, full: { version: "new", items: new Map() } }),
     loadLocalManifest: () => ({ version: "old", items: new Map() }),
     saveManifestToLocal: () => { saved++; },
   } as unknown as YooVersionManager;

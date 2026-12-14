@@ -18,8 +18,7 @@ export default class Updater {
 
   async update(semaphoreLimit?: number) {
     this.log("检查更新...");
-    const manifest = await this.versionManager.generateUpdateManifest();
-    if (!manifest) return this.log("没有需要更新的文件");
+    const { changes: manifest, full } = await this.versionManager.generateUpdateManifest();
     this.log(`需要更新文件数量: ${manifest.items.size}`);
 
     const tasks: DownloadParams[] = Array.from(manifest.items).map(
@@ -34,8 +33,8 @@ export default class Updater {
       ? new PQueue({ concurrency: semaphoreLimit })
       : undefined;
 
-    await this.downloader.downloads(tasks, this.postprocess, semaphore);
-    this.versionManager.saveManifestToLocal(manifest);
+    if (tasks.length) await this.downloader.downloads(tasks, this.postprocess, semaphore);
+    this.versionManager.saveManifestToLocal(full);
     this.log("更新完成");
   }
 

@@ -29,4 +29,5 @@ export const parseAutocardConditionConfig = createSimpleListParser<
   outputPath: './json/autocardCondition.json',
   dataKey: 'data',
   itemSchema: autocardConditionInfoSchema,
+  requireCompleteInput: true,
 })

@@ -29,4 +29,5 @@ export const parseAutocardEffectConfig = createSimpleListParser<
   outputPath: './json/autocardEffect.json',
   dataKey: 'data',
   itemSchema: autocardEffectInfoSchema,
+  requireCompleteInput: true,
 })

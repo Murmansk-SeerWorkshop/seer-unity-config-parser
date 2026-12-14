@@ -35,4 +35,5 @@ export const parseAutoCardRecomConfig = createSimpleListParser<
   outputPath: './json/autoCardRecom.json',
   dataKey: 'data',
   itemSchema: autoCardRecomInfoSchema,
+  requireCompleteInput: true,
 })

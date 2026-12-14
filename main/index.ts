@@ -1,7 +1,5 @@
 import { sendTextMessage } from '../utils/feishu'
-import { existsSync } from 'node:fs'
-import { saveAsJson } from '../utils/ConfigParserTemplate'
-import { parseOrRetire } from './retired-tables'
+import { parseOrRetire, verifyExport } from './retired-tables'
 
 import { parseMonstersConfig } from '../bytes2json/monsters'
 import { parseBuffConfig } from '../bytes2json/buff'
@@ -159,6 +157,7 @@ import { parseWishsuitConfig } from '../bytes2json/wishsuit'
 import { parseWishMintmarkConfig } from '../bytes2json/wishMintmark'
 
 const failures: { name: string; error: string }[] = []
+const retirementMode = verifyExport('./ConfigPackage')
 
 function safeRun(name: string, fn: () => void) {
   try {
@@ -266,13 +265,13 @@ safeRun('autocardBuff', () => {
   parseAutocardBuffConfig('./ConfigPackage/export/autocardBuff.bytes')
 })
 safeRun('autocardCondition', () => {
-  parseOrRetire('autocardCondition', './ConfigPackage/export/autocardCondition.bytes', './ConfigPackage/pgame_configs_bytes', parseAutocardConditionConfig)
+  parseOrRetire('autocardCondition', './ConfigPackage/export/autocardCondition.bytes', retirementMode, parseAutocardConditionConfig)
 })
 safeRun('autocardContent', () => {
   parseAutocardContentConfig('./ConfigPackage/export/autocardContent.bytes')
 })
 safeRun('autocardEffect', () => {
-  parseOrRetire('autocardEffect', './ConfigPackage/export/autocardEffect.bytes', './ConfigPackage/pgame_configs_bytes', parseAutocardEffectConfig)
+  parseOrRetire('autocardEffect', './ConfigPackage/export/autocardEffect.bytes', retirementMode, parseAutocardEffectConfig)
 })
 safeRun('autocardEffectIconDes', () => {
   parseAutocardEffectIconDesConfig(
@@ -286,7 +285,7 @@ safeRun('autocardPlayer', () => {
   parseAutocardPlayerConfig('./ConfigPackage/export/autocardPlayer.bytes')
 })
 safeRun('autoCardRecom', () => {
-  parseOrRetire('autoCardRecom', './ConfigPackage/export/autoCardRecom.bytes', './ConfigPackage/pgame_configs_bytes', parseAutoCardRecomConfig)
+  parseOrRetire('autoCardRecom', './ConfigPackage/export/autoCardRecom.bytes', retirementMode, parseAutoCardRecomConfig)
 })
 safeRun('autocardRole', () => {
   parseAutocardRoleConfig('./ConfigPackage/export/autocardRole.bytes')
@@ -577,17 +576,11 @@ safeRun('aurumEndgameOptionsConfig', () =>
   ),
 )
 safeRun('autoCardbook', () =>
-  parseOrRetire('autoCardbook', './ConfigPackage/export/autoCardbook.bytes', './ConfigPackage/pgame_configs_bytes', parseAutoCardbookConfig),
+  parseOrRetire('autoCardbook', './ConfigPackage/export/autoCardbook.bytes', retirementMode, parseAutoCardbookConfig),
 )
-if (existsSync('./ConfigPackage/export/autoCardBuffWiki.bytes')) {
-  safeRun('autoCardBuffWiki', () =>
-    parseAutoCardBuffWikiConfig('./ConfigPackage/export/autoCardBuffWiki.bytes'),
-  )
-} else {
-  // This optional legacy table is absent from the current official package.
-  saveAsJson({ data: [] }, './json/autoCardBuffWiki.json')
-  console.log('autoCardBuffWiki: 官方资源未提供，输出空表')
-}
+safeRun('autoCardBuffWiki', () =>
+  parseAutoCardBuffWikiConfig('./ConfigPackage/export/autoCardBuffWiki.bytes'),
+)
 safeRun('autocardCV', () =>
   parseAutocardCVConfig('./ConfigPackage/export/autocardCV.bytes'),
 )

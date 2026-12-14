@@ -33,4 +33,5 @@ export const parseAutoCardbookConfig = createSimpleListParser<
   outputPath: './json/autoCardbook.json',
   dataKey: 'data',
   itemSchema: autoCardbookInfoSchema,
+  requireCompleteInput: true,
 })
