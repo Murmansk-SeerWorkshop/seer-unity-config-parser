@@ -1,5 +1,5 @@
 import { sendTextMessage } from '../utils/feishu'
-import { parseOrRetire, verifyExport } from './retired-tables'
+import { parseOrRetire, verifyExport, verifiedLayout } from './retired-tables'
 
 import { parseMonstersConfig } from '../bytes2json/monsters'
 import { parseBuffConfig } from '../bytes2json/buff'
@@ -158,6 +158,7 @@ import { parseWishMintmarkConfig } from '../bytes2json/wishMintmark'
 
 const failures: { name: string; error: string }[] = []
 const retirementMode = verifyExport('./ConfigPackage')
+const layout = verifiedLayout('./ConfigPackage')
 
 function safeRun(name: string, fn: () => void) {
   try {
@@ -262,7 +263,7 @@ safeRun('language', () => {
   parseLanguageConfig('./ConfigPackage/export/language.bytes')
 })
 safeRun('autocardBuff', () => {
-  parseAutocardBuffConfig('./ConfigPackage/export/autocardBuff.bytes')
+  parseAutocardBuffConfig('./ConfigPackage/export/autocardBuff.bytes', layout)
 })
 safeRun('autocardCondition', () => {
   parseOrRetire('autocardCondition', './ConfigPackage/export/autocardCondition.bytes', retirementMode, parseAutocardConditionConfig)
@@ -291,7 +292,7 @@ safeRun('autocardRole', () => {
   parseAutocardRoleConfig('./ConfigPackage/export/autocardRole.bytes')
 })
 safeRun('autocardSeason', () => {
-  parseAutocardSeasonConfig('./ConfigPackage/export/autocardSeason.bytes')
+  parseAutocardSeasonConfig('./ConfigPackage/export/autocardSeason.bytes', layout)
 })
 safeRun('autocardSeasonEffect', () => {
   parseAutocardSeasonEffectConfig(
@@ -482,6 +483,7 @@ safeRun('PveBossLearningTraining', () =>
 safeRun('pvp_expert_seasonrank', () =>
   parsePvpExpertSeasonrankConfig(
     './ConfigPackage/export/pvp_expert_seasonrank.bytes',
+    layout,
   ),
 )
 safeRun('pvp_honorpantheon', () =>

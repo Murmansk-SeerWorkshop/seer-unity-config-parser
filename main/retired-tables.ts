@@ -8,6 +8,11 @@ const required = ['monsters', 'moves', 'buff', 'achievements', 'autocardBuff', '
 const sha256 = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex')
 const md5 = (bytes: Buffer) => createHash('md5').update(bytes).digest('hex')
 
+export function verifiedLayout(packageDir: string): 'current' | '20261106181039' {
+  const digest = sha256(readFileSync(path.join(packageDir, 'pgame_configs_bytes')))
+  return digest === '6ffa46b114e399ebabbda5772af41f3f5f31767417bed62e94378e1a5fc9932f' ? '20261106181039' : 'current'
+}
+
 export function verifyExport(packageDir: string): 'parsed' | 'retired' {
   const binary = readFileSync(path.join(packageDir, 'PackageManifest_ConfigPackage.bytes'))
   const official = new YooManifestParser().parseManifest(binary)

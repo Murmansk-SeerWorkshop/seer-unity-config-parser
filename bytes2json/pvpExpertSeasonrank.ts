@@ -13,8 +13,8 @@ export interface IPvpExpertSeasonrankInfo {
   score1: number
   score2: number
   score3: number
-  sort: number
-  type: number
+  sort?: number
+  type?: number
   time: string
   winrate1: number
   winrate2: number
@@ -41,7 +41,7 @@ const pvpExpertSeasonrankInfoSchema: FieldSchema = [
   ['winrate3', int()],
 ]
 
-export const parsePvpExpertSeasonrankConfig = createSimpleListParser<
+const currentParser = createSimpleListParser<
   IPvpExpertSeasonrankInfo,
   PvpExpertSeasonrankConfig
 >({
@@ -51,3 +51,14 @@ export const parsePvpExpertSeasonrankConfig = createSimpleListParser<
   itemSchema: pvpExpertSeasonrankInfoSchema,
   requireCompleteInput: true,
 })
+
+const historicalParser = createSimpleListParser<IPvpExpertSeasonrankInfo, PvpExpertSeasonrankConfig>({
+  name: 'pvp_expert_seasonrank', outputPath: './json/pvp_expert_seasonrank.json', dataKey: 'data',
+  itemSchema: pvpExpertSeasonrankInfoSchema.filter(([name]) => !['sort', 'type'].includes(name)),
+  requireCompleteInput: true,
+})
+
+export function parsePvpExpertSeasonrankConfig(filePath: string, layout: 'current' | '20261106181039' = 'current'): PvpExpertSeasonrankConfig {
+  if (layout !== 'current' && layout !== '20261106181039') throw new Error('Unsupported pvp_expert_seasonrank layout')
+  return (layout === '20261106181039' ? historicalParser : currentParser)(filePath)
+}

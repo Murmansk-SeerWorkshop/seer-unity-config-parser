@@ -16,8 +16,8 @@ export interface IAutocardBuffInfo {
   IsBfBattleEffect: number
   IsColdWaveEffect: number
   IsGrowthEffect: number
-  IsManifestEffect: number
-  IsSelect: number
+  IsManifestEffect?: number
+  IsSelect?: number
 }
 
 export interface AutocardBuffConfig {
@@ -39,7 +39,7 @@ const autocardBuffInfoSchema: FieldSchema = [
   ['id', int()],
 ]
 
-export const parseAutocardBuffConfig = createSimpleListParser<
+const currentParser = createSimpleListParser<
   IAutocardBuffInfo,
   AutocardBuffConfig
 >({
@@ -49,3 +49,14 @@ export const parseAutocardBuffConfig = createSimpleListParser<
   itemSchema: autocardBuffInfoSchema,
   requireCompleteInput: true,
 })
+
+const historicalParser = createSimpleListParser<IAutocardBuffInfo, AutocardBuffConfig>({
+  name: 'autocardBuff', outputPath: './json/autocardBuff.json', dataKey: 'data',
+  itemSchema: autocardBuffInfoSchema.filter(([name]) => !['IsManifestEffect', 'IsSelect'].includes(name)),
+  requireCompleteInput: true,
+})
+
+export function parseAutocardBuffConfig(filePath: string, layout: 'current' | '20261106181039' = 'current'): AutocardBuffConfig {
+  if (layout !== 'current' && layout !== '20261106181039') throw new Error('Unsupported autocardBuff layout')
+  return (layout === '20261106181039' ? historicalParser : currentParser)(filePath)
+}

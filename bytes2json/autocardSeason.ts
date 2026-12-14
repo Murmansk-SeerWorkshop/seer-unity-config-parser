@@ -20,8 +20,8 @@ export interface IAutocardSeasonInfo {
   scorereward4: string
   scorereward5: string
   scorereward6: string
-  seasoncoin: string
-  seasonicon: string
+  seasoncoin?: string
+  seasonicon?: string
   seasonreward1: string
   seasonreward2: string
   seasonreward3: string
@@ -59,7 +59,7 @@ const autocardSeasonInfoSchema: FieldSchema = [
   ['seasonreward6', text()],
 ]
 
-export const parseAutocardSeasonConfig = createSimpleListParser<
+const currentParser = createSimpleListParser<
   IAutocardSeasonInfo,
   AutocardSeasonConfig
 >({
@@ -69,3 +69,14 @@ export const parseAutocardSeasonConfig = createSimpleListParser<
   itemSchema: autocardSeasonInfoSchema,
   requireCompleteInput: true,
 })
+
+const historicalParser = createSimpleListParser<IAutocardSeasonInfo, AutocardSeasonConfig>({
+  name: 'autocardSeason', outputPath: './json/autocardSeason.json', dataKey: 'data',
+  itemSchema: autocardSeasonInfoSchema.filter(([name]) => !['seasoncoin', 'seasonicon'].includes(name)),
+  requireCompleteInput: true,
+})
+
+export function parseAutocardSeasonConfig(filePath: string, layout: 'current' | '20261106181039' = 'current'): AutocardSeasonConfig {
+  if (layout !== 'current' && layout !== '20261106181039') throw new Error('Unsupported autocardSeason layout')
+  return (layout === '20261106181039' ? historicalParser : currentParser)(filePath)
+}

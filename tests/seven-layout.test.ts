@@ -38,3 +38,25 @@ for (const fixture of cases) {
     }
   })
 }
+
+const historical = [
+  { name: 'autocardBuff', parse: parseAutocardBuffConfig, raw: table([...Array.from({length: 5}, (_, i) => int(i)), ...['desc', 'target', 'param', 'icon'].map(text), int(42)]) },
+  { name: 'autocardSeason', parse: parseAutocardSeasonConfig, raw: table([text('draw'), text('battle'), text('score'), int(42), ...['max', 'name', 'rank', 'reward', 's1', 's2', 's3', 's4', 's5', 's6', 'r1', 'r2', 'r3', 'r4', 'r5', 'r6'].map(text)]) },
+  { name: 'pvp_expert_seasonrank', parse: parsePvpExpertSeasonrankConfig, raw: table([...Array.from({length: 7}, (_, i) => int(i + 1)), text('time'), ...[9, 10, 11].map(int)]) },
+]
+for (const fixture of historical) test(`${fixture.name}: explicitly selected historical layout is strict`, () => {
+  const previous = process.cwd()
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'parser-history-'))
+  try {
+    process.chdir(dir)
+    fs.writeFileSync('input', fixture.raw)
+    assert.equal(fixture.parse('input', '20261106181039').data?.length, 1)
+    const before = fs.readFileSync(path.join('json', `${fixture.name}.json`))
+    for (const bad of [fixture.raw.subarray(0, -1), Buffer.concat([fixture.raw, Buffer.from([0])])]) {
+      fs.writeFileSync('input', bad)
+      assert.throws(() => fixture.parse('input', '20261106181039'))
+      assert.deepEqual(fs.readFileSync(path.join('json', `${fixture.name}.json`)), before)
+    }
+    assert.throws(() => fixture.parse('input', 'unknown' as 'current'), /Unsupported/)
+  } finally { process.chdir(previous); fs.rmSync(dir, {recursive: true, force: true}) }
+})
