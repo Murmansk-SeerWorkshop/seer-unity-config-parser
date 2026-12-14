@@ -1,8 +1,8 @@
 [
   {
     "file": "ActivityCenter.json",
-    "hash": "de8e9f198487ac2f4bc50b83444f19b798f026ec212187d92325fa2413b174a0",
-    "size": 233602
+    "hash": "0a55d3b92c739c4495aafb05ef532417a89a2270e3a6d2a7570d88d12abe780e",
+    "size": 250356
   },
   {
     "file": "ActivityCenter_bisaifu.json",
@@ -26,7 +26,7 @@
   },
   {
     "file": "Activity_TimeUpdateConfig.json",
-    "hash": "95c0ccab9923738f79e98ec4b8c9da5b454eebe775bb479cbafcf5dc921b58e4",
+    "hash": "8689eaee651d66652c184c62ceea327c407c43a8c239aee8d18611d447491344",
     "size": 928
   },
   {
@@ -36,7 +36,7 @@
   },
   {
     "file": "AdAstraGalaxy.json",
-    "hash": "85d4ab9220d1da9c96c4a34320293e71cb6dd2e5b605a3dcc724f45c298392fb",
+    "hash": "6d6fd1a1a42ad72efffde091b709ab3b609fd3cc16f8c5fef8ba31f5b06dfa49",
     "size": 6976
   },
   {
@@ -131,13 +131,13 @@
   },
   {
     "file": "PveBossExperienceTraining.json",
-    "hash": "d17ed73d05606de0a0c8851ff6e822a63671f766f25315bcd5df79bb76564259",
-    "size": 2048
+    "hash": "b2d14c8cb51d34a326351765ed02bc6b0f53742263815edfbbcb2c6ade560196",
+    "size": 2073
   },
   {
     "file": "PveBossLearningTraining.json",
-    "hash": "e2cbf059221b42595e63fedfc6e57a6b915b3044bfaff650b9bcea55c124e639",
-    "size": 2013
+    "hash": "3ab5e6e4de94f423e9bdc08f1017802fa80cd0ad4d6c08eecd66d4f6e794bb9f",
+    "size": 2037
   },
   {
     "file": "WishMintmark.json",
@@ -166,18 +166,18 @@
   },
   {
     "file": "achievementbonus.json",
-    "hash": "1cedb10964422450d65787702ebeebdc8928aeb12fac86c0d4132f6b16e193da",
-    "size": 178450
+    "hash": "0ef8e7158b69450b7e3043659ec740980eb34c0c54415476c12b748286cd2ba1",
+    "size": 179323
   },
   {
     "file": "achievements.json",
-    "hash": "f5307801122f55902d1036feec990aa121f3fcadfbb6324df8f0d24e4c684edc",
-    "size": 699109
+    "hash": "123786504d78e0452c1026ce9c9bce608ce58bce2e163b97b96de2ff6bba5fda",
+    "size": 702331
   },
   {
     "file": "active_sort.json",
-    "hash": "6f9778b3097974db5889bae29bf350703ce097d4f69c9a097f5fa0a726a8a87e",
-    "size": 11887
+    "hash": "79cafcd03bc53bc565752c8455ebb353820a7cc382a7de7e475ead2995d9c7a6",
+    "size": 12336
   },
   {
     "file": "active_sort_bisaifu.json",
@@ -196,8 +196,8 @@
   },
   {
     "file": "archivesStory.json",
-    "hash": "4eecb0dabe940bdfc7fe3b7e5f39458ed7608c39df9950ffa62cf45d4d5c58d6",
-    "size": 1181624
+    "hash": "740d538970d57494c98ec00c75e2b6baaa1e4e380d17b7ab9584c333803ec2df",
+    "size": 1192546
   },
   {
     "file": "archivesStory_temp.json",
@@ -211,33 +211,23 @@
   },
   {
     "file": "autoCardBuffWiki.json",
-    "hash": "d9a04e9dfb552bcd64743004c642d6e355a2935927424b2eb14d41d89e3e08dd",
-    "size": 16
-  },
-  {
-    "file": "autoCardRecom.json",
-    "hash": "382c0af1f69072936bdc8c67dccb6fae4584fd219975cbdde745193e3e7bca15",
-    "size": 3576
+    "hash": "5a9d2d379a3a40fffb0a412c49b63e895946bb9b5eca970aa67d7e280985ee51",
+    "size": 509
   },
   {
     "file": "autoCardVideo.json",
-    "hash": "577f7d54aee8fda63423b65a7afc754bca72bc54a9ca3181cdf260cf4264fcd0",
-    "size": 3554
-  },
-  {
-    "file": "autoCardbook.json",
-    "hash": "ad20067ab8c3785ac09e9fe6a88d388760a2455cdfaebe408a7ee45d0e2c53ef",
-    "size": 734
+    "hash": "38c87fe85a770a95cdafd2be2ca8d8ccf8deeab5021a835022395cd6a52678a3",
+    "size": 10476
   },
   {
     "file": "autoOpenPanel.json",
-    "hash": "1dfdf94ca8ec87cb2232ff7df9ed44f9dbd545e848b787ab97fa45e0a01bb790",
-    "size": 20136
+    "hash": "b8982c8effcd425b4f02f95ce0506494a0fabdd8ab6b12ab566e5e7cb544d72a",
+    "size": 20492
   },
   {
     "file": "autocardBuff.json",
-    "hash": "a2b1910f0dcdac9b9a0f4e2044e6b6adaccf14c98a5a87e608a5c325d1a6ea20",
-    "size": 206382
+    "hash": "2a61a0c0329b4603f00f6b12549e18b5a531c3a11f3af4d07a4afc5b8a3a9876",
+    "size": 248446
   },
   {
     "file": "autocardCV.json",
@@ -245,19 +235,9 @@
     "size": 5879
   },
   {
-    "file": "autocardCondition.json",
-    "hash": "f436421f99a0ac5a5d13a0b9b3d5f8c46ef802e9271c3c28a1e5d4d1b25c7533",
-    "size": 1128
-  },
-  {
     "file": "autocardContent.json",
-    "hash": "9bd9702d329aac00927be04ab0e9f5ea9835ca489fba3540763071d1bf7ca17a",
-    "size": 319613
-  },
-  {
-    "file": "autocardEffect.json",
-    "hash": "eebe9244f862f887d393292ccc26e551c39fe83ab8b9c4423e73be5a477f709a",
-    "size": 3392
+    "hash": "c800b0b0c295084761d2e2031e064f25d9ca57c86289d09726405f7acf9bc844",
+    "size": 350903
   },
   {
     "file": "autocardEffectIconDes.json",
@@ -266,28 +246,28 @@
   },
   {
     "file": "autocardNature.json",
-    "hash": "55973027cdcca1819ef4c9aa595da6cb895fa6729ca7ee5d8cc74ac4c403ac16",
-    "size": 749
+    "hash": "e0c9dd1c475eb3c2daa4858065d0b08270b601e8b9f7342a8b731009684729ee",
+    "size": 827
   },
   {
     "file": "autocardPlayer.json",
-    "hash": "1eb1c4a66be645306a2147e3f91d38bd01c1186a66cd193603afbd46cc6e4a27",
-    "size": 11336
+    "hash": "009d01c800bff1e607573ca3eb005aaef59c3ddec9de6aff61dbf92a11b3260d",
+    "size": 14940
   },
   {
     "file": "autocardRole.json",
-    "hash": "65316293ac8b531bbe1c9fe6707523bcfd09c37fca43df89d84c313b20c508f3",
-    "size": 36515
+    "hash": "2a7d47de6c652a8d6755a4b3ddef045a65c3fcb4f34ccd4c375c8f35099479f3",
+    "size": 37155
   },
   {
     "file": "autocardScreen.json",
-    "hash": "67551adf0e80e1175d84b03f27833cbb916aa5a0d3c663b6ef970d9cd5a69da0",
-    "size": 1541
+    "hash": "e08a4184b603224b340e2194efc032b3e2f4e72df453788e61d731269bc19403",
+    "size": 2364
   },
   {
     "file": "autocardSeason.json",
-    "hash": "71282be239194426f30eeed7be9a94f5973a50c64294f474a4ecb211b20ebecf",
-    "size": 1614
+    "hash": "bc8da6c7e79f505cb76cf17cf88d08a580b3a0fba1f1f602d2c41ad1a1698066",
+    "size": 2626
   },
   {
     "file": "autocardSeasonEffect.json",
@@ -301,8 +281,8 @@
   },
   {
     "file": "autocardSkin.json",
-    "hash": "ca80cc1a2ae2cf1612c7edbf4bb8320852dc209bc092afa418c7c9a59d0d1660",
-    "size": 7484
+    "hash": "7805414a52e42d5053c9ee6d0686022d2ded0a577e0277759085edc4e241bd0e",
+    "size": 10245
   },
   {
     "file": "awakenbossbuff.json",
@@ -311,13 +291,13 @@
   },
   {
     "file": "awakenbossconfig.json",
-    "hash": "98ac0f806215d7dadf4400485afb0ad1da0e91e75b769e5253f4a5fc12d7562e",
-    "size": 2553
+    "hash": "8231e075f4dbdd11f9a9b5f32cd6f08dfbb29a3b90cae0c3364e8ac28590d843",
+    "size": 2606
   },
   {
     "file": "awakenbosslevel.json",
-    "hash": "f80c4ed9d45be4fcdb8c15757e9445c52d0b886f04a66418bf6732b0304340ba",
-    "size": 8576
+    "hash": "970fc8d1133f13df83254f7156a2c4830d7e207986649602e83f754291cdb1d6",
+    "size": 8888
   },
   {
     "file": "awakencondition.json",
@@ -326,8 +306,8 @@
   },
   {
     "file": "awakendetail.json",
-    "hash": "c7e4c2c365fe45d67a03f910a61b439f25dadeae92dcb72c72e59a9e4722524a",
-    "size": 24787
+    "hash": "8d113d7b785e6d1e390f9fd042e352bb628ca90848476b655abc83f94b9e28b2",
+    "size": 26396
   },
   {
     "file": "awakenlevel.json",
@@ -336,8 +316,8 @@
   },
   {
     "file": "awakenlist.json",
-    "hash": "225569360f193f572e10a8b6a0d0dfa59e0486314b5bd3db8dd8b37c4dcca762",
-    "size": 11460
+    "hash": "9f6135a79fa66f38aba943ce13b87281d3bfadf8dc236268ae83a12aaddd97b2",
+    "size": 12351
   },
   {
     "file": "awakentask.json",
@@ -406,8 +386,8 @@
   },
   {
     "file": "bossInfo.json",
-    "hash": "7eef22b10ff42ec0dc7ca7b583d637cd534cd959650ec587139d31471de751c4",
-    "size": 82370
+    "hash": "ef9ddeb0f95764aa34dc8dce409a41026e970bcf4c9e5889d16910e4e37154f5",
+    "size": 76745
   },
   {
     "file": "bottlebonus.json",
@@ -446,8 +426,8 @@
   },
   {
     "file": "buff.json",
-    "hash": "110ade8858be95e7cf7af5e235be371576bee4d7fc0ec5055e5f0c064359b60e",
-    "size": 750101
+    "hash": "ea2bce1b24e0e064ba942ad4084b4731ed46445c8ce263b9a3318c606beb3188",
+    "size": 755136
   },
   {
     "file": "channel.json",
@@ -456,13 +436,13 @@
   },
   {
     "file": "chapter.json",
-    "hash": "a9e4e03dde921a196bff01560283354097706625663392ba69b6587ec13881ea",
-    "size": 26539
+    "hash": "e531db750517cf02df23578e8c9afade1c5e89a5df9610a27e533bdfaacf461e",
+    "size": 26543
   },
   {
     "file": "clothItems.json",
-    "hash": "c37b12ea175f5ecfeab03ae0cef176bc4d2babbabde618ce69af5b1e71c9452e",
-    "size": 693079
+    "hash": "c66f26512af36ec5e551551ef66486a89f5244b7af5cfeb95a0098c80ab48bf5",
+    "size": 695099
   },
   {
     "file": "dailytask.json",
@@ -501,18 +481,18 @@
   },
   {
     "file": "effectDes.json",
-    "hash": "4ddc986012b487204f48f42e995a320928d9a2b56e7b45874c7023739092ed9b",
-    "size": 188476
+    "hash": "d951eaf54ab1c81afe235d0004e1893f706912625a1093838b4d62c134e20fbe",
+    "size": 193173
   },
   {
     "file": "effectIcon.json",
-    "hash": "bcf0844a9ce0fd89848bf82bfd1ab72dadb561fa0a1110bb8816a5d0f63d8617",
-    "size": 1700735
+    "hash": "d2bf9617ffadae17a7c00a6222c1ab607a71f31a1dc44611aa525ed4af738ef2",
+    "size": 1729006
   },
   {
     "file": "effectInfo.json",
-    "hash": "efcb2177d03a3c5d3b3e0cd4016d2f3508a60bebf33a2341afb4c4574d860d10",
-    "size": 909674
+    "hash": "9e0338e6fba1102d5d6d03cdff52fb6e6d4bfce8bd72f2a7e9bc0df1f40df9d3",
+    "size": 931291
   },
   {
     "file": "emoji.json",
@@ -536,8 +516,8 @@
   },
   {
     "file": "exchange_clt.json",
-    "hash": "7c5952fc0775e80ebd5651de0d74281922607f5790939223a0de9961bcfaa5f8",
-    "size": 270422
+    "hash": "57ce9d407230f1642beb6642398b40ecc5ae11a5bc340cbf363e30f9e2bba825",
+    "size": 271724
   },
   {
     "file": "exp_tower.json",
@@ -571,8 +551,8 @@
   },
   {
     "file": "guidePetRecommend.json",
-    "hash": "12f5a8effd3266a5f664597363dfedc10f0989bbad1d3aab1fa4e609338ca0ea",
-    "size": 363864
+    "hash": "6058942bbb8b7e8f72e942afbb6599f0e9315c4c526911dae9539192b6832401",
+    "size": 370994
   },
   {
     "file": "h5_12th_box.json",
@@ -591,8 +571,8 @@
   },
   {
     "file": "help_tips.json",
-    "hash": "d087581d0730f298ac0b6c904941932ad9e453974c353e96ceab455ad7dc71b2",
-    "size": 343611
+    "hash": "039dbbc167db7558ba1044302386b73d227c5cfebae0503678e9f1524b060491",
+    "size": 359862
   },
   {
     "file": "helper.json",
@@ -606,18 +586,18 @@
   },
   {
     "file": "itemsOptimizeCatItems13.json",
-    "hash": "8a4b5158aafdfb0516956e0a16e3be6fb6ebcf448634b153bcd62e2d9f2816b8",
-    "size": 339578
+    "hash": "cb771c760abd46d12434d035e5ab27d88cdf032c43701c2fa484ab34eefb0812",
+    "size": 341598
   },
   {
     "file": "jumptarget.json",
-    "hash": "f95a5c87d44b11b63715c80c21b57861a53e6239cf2c8f3a7f7d3c9023b0233a",
-    "size": 76887
+    "hash": "27349f3fd20844704e06b31b8187ad789ee714a8aa5e6828753e1b189f183dca",
+    "size": 79611
   },
   {
     "file": "language.json",
-    "hash": "e808f73265536f2e419f4a01175f21855c019c6cb095a84b3cafcec2164168fd",
-    "size": 218179
+    "hash": "81904dd369bae76498289363cd191586f141c24c02b975d32f7ba8eaaec9c4a9",
+    "size": 218915
   },
   {
     "file": "lanternQuestion.json",
@@ -656,8 +636,8 @@
   },
   {
     "file": "mintmark.json",
-    "hash": "cdcbeb67482b1dd30dee89eac38494b728c3ea6beee7a47bb0f261d377d60e00",
-    "size": 2392900
+    "hash": "86b541f61f18f903c4067b41694a2473fdbfaa75905ac3b12e10e1f85d3e31e1",
+    "size": 2399806
   },
   {
     "file": "mintmarkElevare.json",
@@ -671,13 +651,13 @@
   },
   {
     "file": "monsters.json",
-    "hash": "49fef0268693f2f759760ef98dfe50bbf667974469bf90244414054b4036dc91",
-    "size": 15560800
+    "hash": "5034fe3829be5b4f2342e774faa0e9c6cec7dc7117ce8b419ffb818c0b41dcb0",
+    "size": 15610787
   },
   {
     "file": "monthpet.json",
-    "hash": "1734047f31ceac472cf0413cafeb15c21d67661bb56beb6c286272be9a2f80a0",
-    "size": 1926
+    "hash": "64d3ec5b4565442eeb3cfe8192edb720e055c9c8b8c523cf3cfa101d7e0397bd",
+    "size": 1941
   },
   {
     "file": "mount_tail.json",
@@ -686,8 +666,8 @@
   },
   {
     "file": "moves.json",
-    "hash": "8fc25bccca0655b7910ba4997ca4f47f2034ce42f1e88277562eb7f495af8dd1",
-    "size": 15531941
+    "hash": "8ed9f4d0db02eac9a97a1b9dd33343a001f8f338785be77154e01d61d4d4eff1",
+    "size": 16335534
   },
   {
     "file": "newBraveChallenge.json",
@@ -711,8 +691,8 @@
   },
   {
     "file": "new_monster_level.json",
-    "hash": "dcadf147d1772ba9d431ec0207f1985fd37c8ed81ae545cedb7ae66c5e8e01a1",
-    "size": 572963
+    "hash": "77e63c80a31c37f53468bcf08bb1d5d0fb3cec680300d2ec79a302c13f495ad7",
+    "size": 584259
   },
   {
     "file": "new_monster_level_bisaifu.json",
@@ -731,8 +711,8 @@
   },
   {
     "file": "new_super_design.json",
-    "hash": "9143897d4585179c9d2d0a6c40ea79975c9ece08540c169602cba99a511bbe77",
-    "size": 2115427
+    "hash": "f23de221a263bf0f494d84a3c48f528ed118e1126fcac0a0d0dc51add78774f4",
+    "size": 2164846
   },
   {
     "file": "npc.json",
@@ -751,13 +731,13 @@
   },
   {
     "file": "pet_skin.json",
-    "hash": "ca8aadb2d80d00e2737f51535a50ebf7ccbcaa06651beca113f5f1c1744f9b5f",
-    "size": 326973
+    "hash": "a32637a96b36ae42ab795be7b4fb3272a7eb42b6909164b239f4c50d3b03d4a7",
+    "size": 330971
   },
   {
     "file": "petbook.json",
-    "hash": "3b98e4cb30624c0f49b50a373c379ab0fd00e9030bb29b0a512a2a927e52ddd8",
-    "size": 1250242
+    "hash": "e7afc20837d163e52aa0114bc139ba55bd63a3f0fe08ce8219e5bb9afc06c50b",
+    "size": 1252790
   },
   {
     "file": "privateCostDiamondReward.json",
@@ -786,8 +766,8 @@
   },
   {
     "file": "profilephoto.json",
-    "hash": "99e9e1c87e5a7727a92eac2e65fc1e9a23fd68745a44c52c10917d84fbbc2cde",
-    "size": 117103
+    "hash": "d864bbce766306dff7ebbc0d701088dc3636b8b2f18d21535d46d2a5803f0c0a",
+    "size": 124489
   },
   {
     "file": "pveEnter.json",
@@ -796,13 +776,13 @@
   },
   {
     "file": "pvpCostMode_cost.json",
-    "hash": "76254f0d3d3b62c6eea1736d30ccf74ae279ec0d9a1e1df78a5cfc4392c49848",
-    "size": 1565
+    "hash": "8a53ad01cd38891da839221ecffac69dd85f4debff78b95ffd58fd41364b1aeb",
+    "size": 1530
   },
   {
     "file": "pvpCostMode_vote.json",
-    "hash": "265950a6620df22fa0c04faca47933e6462fd34897bc74bde390b85e7a3be508",
-    "size": 987
+    "hash": "f62edde25320f5cdc7758ad56bd517f86c40078819a7eb0f7fbab18311a95b85",
+    "size": 1041
   },
   {
     "file": "pvpCostMode_votePrice.json",
@@ -826,23 +806,23 @@
   },
   {
     "file": "pvp_ban.json",
-    "hash": "cd0ea99142aa766d884d94280e731a6eab210cbd636bc79cdb3e1936b239bb6d",
+    "hash": "8daa887d484f655f370f67b237c8c97b38e8ba20ddc86612fb2106509e4b326d",
     "size": 929
   },
   {
     "file": "pvp_ban_expert.json",
-    "hash": "b73295e4a10e0f8e2b69c868ccbad92539d8e54c4fdef64a8676a9f5493495e2",
+    "hash": "44a153f59372b83c9cf800c9ad94aa795aae96f987159fb0f83ab37b5c8e0bdb",
     "size": 381
   },
   {
     "file": "pvp_expert_seasonrank.json",
-    "hash": "e10e6756c434d0a44f9bec0642624cf3e4783fdee5f8e5b7c9a3c0230b55709c",
-    "size": 1406
+    "hash": "1adc7c7dcf73e367f9c13611efb78ecaf0d09d4bdbf154fada6d8297c597802f",
+    "size": 1576
   },
   {
     "file": "pvp_honorpantheon.json",
-    "hash": "9599b789e354d439fdc7fd46818e936ff6531af4a2cca2fd274c41f438bba21f",
-    "size": 147
+    "hash": "8bd87d957820f4225f420d60475d5b70d7a626a9f583bd5c5036f69d8f24516f",
+    "size": 273
   },
   {
     "file": "pvp_quizshop.json",
@@ -881,13 +861,13 @@
   },
   {
     "file": "pvp_vote.json",
-    "hash": "ba842ae932dd524fb05a3bf4701722b6a84cef906a5fcb3488f831307fe57f61",
-    "size": 1154
+    "hash": "8eaad28b77575006de1750870d986ad6af3a0ef78f2e01eb17a34f43b007f39c",
+    "size": 1518
   },
   {
     "file": "skillEffect.json",
-    "hash": "31a605e66c8b02eb8d11d3bfa8196b574bc15fc97cc6b8f0d00cfa36ce2a72f6",
-    "size": 1064042
+    "hash": "61968c9a8188d0232459da08e7dd6d6111d060730bd954a9bb9333a7cb7e67ff",
+    "size": 1084387
   },
   {
     "file": "skillTypes.json",
@@ -896,8 +876,8 @@
   },
   {
     "file": "suit.json",
-    "hash": "aeb0e980f75b999cfc7e868a4dfa532b0cca4ed9f198463fdb0f6e609ee2efb9",
-    "size": 155189
+    "hash": "e2e5cba293592c0df2cebfc5c1cd07a46a9feb4c2e9160a93aafc5cbdbb63441",
+    "size": 155956
   },
   {
     "file": "typesRelation.json",
