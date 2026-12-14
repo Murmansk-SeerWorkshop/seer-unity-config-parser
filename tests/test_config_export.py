@@ -52,7 +52,7 @@ class ExportTests(unittest.TestCase):
 
     def test_unsafe_duplicate_partial_and_missing_critical(self):
         required = sorted(module.REQUIRED)
-        for names in [required + ['../evil'], required + ['Moves'], required + ['autoCardbook'], required[1:]]:
+        for names in [required + ['../evil'], required + ['Moves'], required + ['autoCardbook'], required[1:], sorted((module.REQUIRED - {'autoCardBuffWiki'}) | module.RETIRED)]:
             with self.subTest(names=names), self.assertRaises(ValueError):
                 self.run_export(names)
         self.assertFalse((self.root.parent / 'evil.bytes').exists())
@@ -61,3 +61,10 @@ class ExportTests(unittest.TestCase):
         (self.root / 'pgame_configs_bytes').write_bytes(b'bad')
         with self.assertRaisesRegex(ValueError, 'does not match'):
             self.run_export(sorted(module.REQUIRED))
+
+    def test_historical_wiki_exception_is_exact_and_requires_all_four(self):
+        sha = '6ffa46b114e399ebabbda5772af41f3f5f31767417bed62e94378e1a5fc9932f'
+        self.assertTrue(module.historical_wiki_allowed(sha, module.RETIRED, {'autoCardBuffWiki'}))
+        self.assertFalse(module.historical_wiki_allowed('other', module.RETIRED, {'autoCardBuffWiki'}))
+        self.assertFalse(module.historical_wiki_allowed(sha, set(), {'autoCardBuffWiki'}))
+        self.assertFalse(module.historical_wiki_allowed(sha, module.RETIRED, {'autoCardBuffWiki', 'moves'}))

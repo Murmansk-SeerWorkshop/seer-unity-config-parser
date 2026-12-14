@@ -15,6 +15,10 @@ NAME = re.compile(r'^[A-Za-z0-9_]+$')
 RESERVED = {'CON', 'PRN', 'AUX', 'NUL', *(f'COM{i}' for i in range(1, 10)), *(f'LPT{i}' for i in range(1, 10))}
 
 
+def historical_wiki_allowed(bundle_sha256, names, missing):
+    return (bundle_sha256 == '6ffa46b114e399ebabbda5772af41f3f5f31767417bed62e94378e1a5fc9932f' and RETIRED.issubset(names) and missing == {'autoCardBuffWiki'})
+
+
 def export(package: Path, load=UnityPy.load):
     manifest_raw = (package / 'PackageManifest_ConfigPackage.json').read_bytes()
     manifest = json.loads(manifest_raw)
@@ -57,7 +61,9 @@ def export(package: Path, load=UnityPy.load):
             (stage / f'{name}.bytes').write_bytes(raw)
             entries.append({'name': name, 'size': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()})
         names = {entry['name'] for entry in entries}
-        if not REQUIRED.issubset(names):
+        missing = REQUIRED - names
+        historical_wiki = historical_wiki_allowed(hashlib.sha256(data).hexdigest(), names, missing)
+        if missing and not historical_wiki:
             raise ValueError('Missing critical config tables')
         present = RETIRED & names
         if present and present != RETIRED:

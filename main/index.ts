@@ -1,4 +1,6 @@
 import { sendTextMessage } from '../utils/feishu'
+import { existsSync } from 'node:fs'
+import { saveAsJson } from '../utils/ConfigParserTemplate'
 import { parseOrRetire, verifyExport, verifiedLayout } from './retired-tables'
 
 import { parseMonstersConfig } from '../bytes2json/monsters'
@@ -580,9 +582,15 @@ safeRun('aurumEndgameOptionsConfig', () =>
 safeRun('autoCardbook', () =>
   parseOrRetire('autoCardbook', './ConfigPackage/export/autoCardbook.bytes', retirementMode, parseAutoCardbookConfig),
 )
-safeRun('autoCardBuffWiki', () =>
-  parseAutoCardBuffWikiConfig('./ConfigPackage/export/autoCardBuffWiki.bytes'),
-)
+safeRun('autoCardBuffWiki', () => {
+  const input = './ConfigPackage/export/autoCardBuffWiki.bytes'
+  if (layout === '20261106181039' && retirementMode === 'parsed' && !existsSync(input)) {
+    saveAsJson({ data: [] }, './json/autoCardBuffWiki.json')
+    console.log('autoCardBuffWiki: source unavailable in verified historical bundle; legacy empty compatibility output, not extracted data')
+  } else {
+    parseAutoCardBuffWikiConfig(input)
+  }
+})
 safeRun('autocardCV', () =>
   parseAutocardCVConfig('./ConfigPackage/export/autocardCV.bytes'),
 )

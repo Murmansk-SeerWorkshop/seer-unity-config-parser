@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import test from 'node:test'
-import { parseOrRetire, verifyExport } from '../main/retired-tables'
+import { historicalWikiAllowed, parseOrRetire, verifyExport } from '../main/retired-tables'
 import { parseAutocardConditionConfig } from '../bytes2json/autocardCondition'
 import { parseAutocardEffectConfig } from '../bytes2json/autocardEffect'
 import { parseAutoCardRecomConfig } from '../bytes2json/autoCardRecom'
@@ -17,6 +17,14 @@ const u16 = (n: number) => { const b = Buffer.alloc(2); b.writeUInt16LE(n); retu
 const text = (s: string) => { const b = Buffer.from(s); return Buffer.concat([u16(b.length), b]) }
 const required = ['monsters', 'moves', 'buff', 'achievements', 'autocardBuff', 'autocardSeason', 'pvp_expert_seasonrank', 'autoCardBuffWiki']
 const legacy = ['autocardCondition', 'autocardEffect', 'autoCardRecom', 'autoCardbook']
+
+test('historical wiki exception requires exact bundle, all legacy tables and only wiki missing', () => {
+  const sha = '6ffa46b114e399ebabbda5772af41f3f5f31767417bed62e94378e1a5fc9932f'
+  assert.equal(historicalWikiAllowed(sha, 4, ['autoCardBuffWiki']), true)
+  assert.equal(historicalWikiAllowed('other', 4, ['autoCardBuffWiki']), false)
+  assert.equal(historicalWikiAllowed(sha, 3, ['autoCardBuffWiki']), false)
+  assert.equal(historicalWikiAllowed(sha, 4, ['autoCardBuffWiki', 'moves']), false)
+})
 
 function fixture(dir: string, names: string[], version = '20261211145553') {
   const bundle = Buffer.from('test bundle for ' + version)
@@ -51,6 +59,7 @@ test('partial legacy, incomplete export, bad manifest and corrupt bundle are rej
   isolated(dir => { fixture(dir, required); fs.writeFileSync(path.join(dir, 'PackageManifest_ConfigPackage.bytes'), 'bad'); assert.throws(() => verifyExport(dir)) })
   isolated(dir => { fixture(dir, required); fs.writeFileSync(path.join(dir, 'export/unknown.bytes'), 'x'); assert.throws(() => verifyExport(dir), /Unexpected/) })
   isolated(dir => { fixture(dir, required.filter(n => n !== 'moves')); assert.throws(() => verifyExport(dir), /critical/) })
+  isolated(dir => { fixture(dir, [...required.filter(n => n !== 'autoCardBuffWiki'), ...legacy], '20270101000000'); assert.throws(() => verifyExport(dir), /critical/) })
   isolated(dir => { fixture(dir, required); fs.writeFileSync(path.join(dir, 'export/moves.bytes'), 'tampered'); assert.throws(() => verifyExport(dir), /Export mismatch/) })
   isolated(dir => { fixture(dir, required); fs.unlinkSync(path.join(dir, 'export/.inventory.json')); assert.throws(() => verifyExport(dir)) })
   isolated(dir => {
