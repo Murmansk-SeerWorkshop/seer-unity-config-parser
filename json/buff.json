@@ -1483,7 +1483,7 @@
       "id": 150
     },
     {
-      "Desc": "{0}回合内，若对手使用{skilltypeC[1]}攻击，则恢复{2}点体力",
+      "Desc": "{0}回合内，若对手使用{skilltypeC[1]}技能，则恢复{2}点体力",
       "Tag": "恢复",
       "desc_tag": "skilltypeC",
       "icon": [
@@ -8719,7 +8719,7 @@
       "id": 891
     },
     {
-      "Desc": "令对手下{0}次属性技能无效",
+      "Desc": "下{0}次属性技能无效",
       "Tag": "技能无效",
       "desc_tag": "",
       "icon": [
@@ -8861,6 +8861,96 @@
       ],
       "icontype": 0,
       "id": 906
+    },
+    {
+      "Desc": "{0}回合内{1}%闪避对手攻击，对手攻击技能命中时令对手{abst[2]}",
+      "Tag": "闪避",
+      "desc_tag": "abst",
+      "icon": [
+        16
+      ],
+      "icontype": 0,
+      "id": 907
+    },
+    {
+      "Desc": "{0}回合内属性技能无效",
+      "Tag": "技能无效",
+      "desc_tag": "",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 908
+    },
+    {
+      "Desc": "{roundnext[0]}造成的攻击伤害额外降低{1}%",
+      "Tag": "伤害降低",
+      "desc_tag": "roundnext",
+      "icon": [
+        41
+      ],
+      "icontype": 0,
+      "id": 909
+    },
+    {
+      "Desc": "{0}回合内自身使用{skilltypeC[1]}技能时令对手全属性-{2}",
+      "Tag": "弱化",
+      "desc_tag": "skilltypeC",
+      "icon": [
+        18
+      ],
+      "icontype": 0,
+      "id": 910
+    },
+    {
+      "Desc": "{0}回合内自身使用{skilltypeC[1]}技能时使自身全属性+{2}",
+      "Tag": "强化",
+      "desc_tag": "skilltypeC",
+      "icon": [
+        20
+      ],
+      "icontype": 0,
+      "id": 911
+    },
+    {
+      "Desc": "令对手下{0}次攻击技能无效",
+      "Tag": "技能无效",
+      "desc_tag": "",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 912
+    },
+    {
+      "Desc": "下{0}次受到的攻击伤害减少{1}%",
+      "Tag": "减伤",
+      "desc_tag": "",
+      "icon": [
+        29
+      ],
+      "icontype": 0,
+      "id": 913
+    },
+    {
+      "Desc": "{roundnext[0]}攻击无视对手攻击免疫效果",
+      "Tag": "无视攻击免疫",
+      "desc_tag": "roundnext",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 914
+    },
+    {
+      "Desc": "下1次使用的攻击技能必定打出致命一击",
+      "Tag": "致命一击",
+      "desc_tag": "",
+      "icon": [
+        36
+      ],
+      "icontype": 0,
+      "id": 915
     },
     {
       "Desc": "免疫能力下降",
@@ -9057,7 +9147,7 @@
       "id": 2020
     },
     {
-      "Desc": "使对手的{skilltypeC[0]}攻击无效",
+      "Desc": "使对手的{skilltypeC[0]}技能无效",
       "Tag": "技能无效",
       "desc_tag": "skilltypeC",
       "icon": [
@@ -10358,7 +10448,7 @@
       "id": 2154
     },
     {
-      "Desc": "免疫{skilltypeC[0]}技能攻击",
+      "Desc": "免疫{skilltypeC[0]}技能",
       "Tag": "技能无效",
       "desc_tag": "skilltypeC",
       "icon": [
@@ -10732,7 +10822,7 @@
       "id": 2192
     },
     {
-      "Desc": "{0}%令对手的{skilltypeC[1]}攻击失效",
+      "Desc": "{0}%令对手的{skilltypeC[1]}技能失效",
       "Tag": "技能无效",
       "desc_tag": "skilltypeC",
       "icon": [
@@ -26870,9 +26960,12 @@
       "id": 3873
     },
     {
-      "Desc": "下1次技能附加群芳加护消失时受到攻击伤害{0}%的百分比伤害",
-      "Tag": "增伤",
+      "Desc": "下1次技能附加{0}点百分比伤害",
+      "Tag": "附加伤害",
       "desc_tag": "",
+      "icon": [
+        34
+      ],
       "icontype": 0,
       "id": 3874
     },
@@ -34172,6 +34265,160 @@
       ],
       "icontype": 0,
       "id": 4638
+    },
+    {
+      "Desc": "免疫下{0}次对手的攻击",
+      "Tag": "技能无效",
+      "desc_tag": "",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 4639
+    },
+    {
+      "Desc": "{0}回合内免疫受到的异常状态",
+      "Tag": "免疫异常",
+      "desc_tag": "",
+      "icon": [
+        22
+      ],
+      "icontype": 0,
+      "id": 4640
+    },
+    {
+      "Desc": "{0}回合内造成的攻击伤害提升50%",
+      "Tag": "增伤",
+      "desc_tag": "",
+      "icontype": 0,
+      "id": 4641
+    },
+    {
+      "Desc": "{roundnext[0]}先制+{1}",
+      "Tag": "先制",
+      "desc_tag": "roundnext",
+      "icon": [
+        6
+      ],
+      "icontype": 0,
+      "id": 4642
+    },
+    {
+      "Desc": "本场战斗自身造成的攻击伤害提升{0}%",
+      "Tag": "增伤",
+      "desc_tag": "",
+      "icontype": 0,
+      "id": 4643
+    },
+    {
+      "Desc": "本次在场自身{0}%闪避对手的攻击",
+      "Tag": "闪避",
+      "desc_tag": "",
+      "icon": [
+        16
+      ],
+      "icontype": 0,
+      "id": 4644
+    },
+    {
+      "Desc": "本次在场自身免疫受到的能力下降状态",
+      "Tag": "免疫弱化",
+      "desc_tag": "",
+      "icon": [
+        23
+      ],
+      "icontype": 0,
+      "id": 4645
+    },
+    {
+      "Desc": "自身免疫下{0}次受到的攻击伤害",
+      "Tag": "免伤",
+      "desc_tag": "",
+      "icon": [
+        25
+      ],
+      "icontype": 0,
+      "id": 4646
+    },
+    {
+      "Desc": "{0}回合内自身技能先制+1且造成的攻击伤害提升50%",
+      "Tag": "先制|增伤",
+      "desc_tag": "",
+      "icon": [
+        6
+      ],
+      "icontype": 0,
+      "id": 4647
+    },
+    {
+      "Desc": "{roundnext[0]}所有技能先制+1",
+      "Tag": "先制",
+      "desc_tag": "roundnext",
+      "icon": [
+        6
+      ],
+      "icontype": 0,
+      "id": 4648
+    },
+    {
+      "Desc": "{0}回合内攻击技能无效",
+      "Tag": "技能无效",
+      "desc_tag": "",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 4649
+    },
+    {
+      "Desc": "{0}回合内属性技能无效",
+      "Tag": "技能无效",
+      "desc_tag": "",
+      "icon": [
+        10
+      ],
+      "icontype": 0,
+      "id": 4650
+    },
+    {
+      "Desc": "下{0}次受到高于{1}的攻击伤害后保留{2}点体力",
+      "Tag": "免死",
+      "desc_tag": "",
+      "icon": [
+        24
+      ],
+      "icontype": 0,
+      "id": 4651
+    },
+    {
+      "Desc": "{0}回合内使用攻击技能额外附加自身已损失体力{1}%的百分比伤害",
+      "Tag": "附加伤害",
+      "desc_tag": "",
+      "icon": [
+        34
+      ],
+      "icontype": 0,
+      "id": 4652
+    },
+    {
+      "Desc": "{0}回合内体力恢复效果减少至60%，受到的百分比伤害提升30%",
+      "Tag": "降疗",
+      "desc_tag": "",
+      "icon": [
+        28
+      ],
+      "icontype": 0,
+      "id": 4653
+    },
+    {
+      "Desc": "下{0}次使用的攻击技能必定打出致命一击",
+      "Tag": "致命一击",
+      "desc_tag": "",
+      "icon": [
+        36
+      ],
+      "icontype": 0,
+      "id": 4654
     }
   ]
 }

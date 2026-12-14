@@ -4026,7 +4026,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -5034,7 +5034,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -6546,7 +6546,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -7032,7 +7032,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -9696,7 +9696,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10110,7 +10110,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10632,7 +10632,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10643,14 +10643,14 @@
         "Go": "",
         "GoType": "",
         "ID": 593,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4275,
         "Name": "蝶语蔷薇·莫伊莱",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10661,14 +10661,14 @@
         "Go": "",
         "GoType": "",
         "ID": 594,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4498,
         "Name": "幻梦一吻·弗丽嘉",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10679,14 +10679,14 @@
         "Go": "",
         "GoType": "",
         "ID": 595,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 3964,
         "Name": "炼狱归来·辛",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10697,14 +10697,14 @@
         "Go": "",
         "GoType": "",
         "ID": 596,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4422,
         "Name": "咒源追猎·东辉",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -14873,7 +14873,7 @@
         "Go": "",
         "GoType": "",
         "ID": 828,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3586,
         "Name": "破晓者·英卡洛斯",
         "SkinKind": [
@@ -14891,7 +14891,7 @@
         "Go": "",
         "GoType": "",
         "ID": 829,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4358,
         "Name": "极速抢修·杰特洛",
         "SkinKind": [
@@ -14909,7 +14909,7 @@
         "Go": "",
         "GoType": "",
         "ID": 830,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3886,
         "Name": "凛夜将至·柯尔德",
         "SkinKind": [
@@ -14927,7 +14927,7 @@
         "Go": "",
         "GoType": "",
         "ID": 831,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4629,
         "Name": "荣光之约·蒙鲁特",
         "SkinKind": [
@@ -15089,7 +15089,7 @@
         "Go": "",
         "GoType": "",
         "ID": 840,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4911,
         "Name": "星际领航员·艾欧丽娅",
         "SkinKind": [
@@ -15143,7 +15143,7 @@
         "Go": "",
         "GoType": "",
         "ID": 843,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 3940,
         "Name": "傲世飞将·吕布",
         "SkinKind": [
@@ -15233,7 +15233,7 @@
         "Go": "",
         "GoType": "",
         "ID": 848,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4915,
         "Name": "古典艺术·西曼德妮",
         "SkinKind": [
@@ -15251,7 +15251,7 @@
         "Go": "",
         "GoType": "",
         "ID": 849,
-        "Jumptarget": 0,
+        "Jumptarget": 114195,
         "MonID": 4908,
         "Name": "偶像叛客·蕊沃尔",
         "SkinKind": [
@@ -15798,7 +15798,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 1,
             "Type": 2,
             "Year": 2026
           }
@@ -15860,10 +15860,10 @@
         "Type": 3
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 883,
-        "Jumptarget": 114153,
+        "Jumptarget": 0,
         "MonID": 4605,
         "Name": "甘落清心·欧根尼克",
         "SkinKind": [
@@ -15878,10 +15878,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 884,
-        "Jumptarget": 114153,
+        "Jumptarget": 0,
         "MonID": 4468,
         "Name": "鼎镇绛河·嬴政",
         "SkinKind": [
@@ -15896,10 +15896,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 885,
-        "Jumptarget": 2,
+        "Jumptarget": 0,
         "MonID": 4215,
         "Name": "坎贝尔",
         "SkinKind": [
@@ -15914,10 +15914,10 @@
         "Type": 0
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 886,
-        "Jumptarget": 114178,
+        "Jumptarget": 0,
         "MonID": 4500,
         "Name": "灵祈万象·武心婵",
         "SkinKind": [
@@ -15932,10 +15932,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 887,
-        "Jumptarget": 114178,
+        "Jumptarget": 0,
         "MonID": 4421,
         "Name": "圣贯宙合·赵云",
         "SkinKind": [
@@ -15948,6 +15948,204 @@
           }
         ],
         "Type": 18
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 888,
+        "Jumptarget": 0,
+        "MonID": 3311,
+        "Name": "小小灵神",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 889,
+        "Jumptarget": 0,
+        "MonID": 3311,
+        "Name": "曙光星律·圣光灵神",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 18
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 890,
+        "Jumptarget": 0,
+        "MonID": 4663,
+        "Name": "墨意千峰·关银屏",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 891,
+        "Jumptarget": 0,
+        "MonID": 4355,
+        "Name": "日蚀·终末大天使",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 2
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 892,
+        "Jumptarget": 0,
+        "MonID": 4969,
+        "Name": "星际信使·米铃娜",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 893,
+        "Jumptarget": 0,
+        "MonID": 3396,
+        "Name": "夜宴余杯·潘多拉",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 29,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 16
+      },
+      {
+        "Go": "",
+        "GoType": "",
+        "ID": 894,
+        "Jumptarget": 0,
+        "MonID": 3613,
+        "Name": "茉蕊儿",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 0
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 895,
+        "Jumptarget": 2,
+        "MonID": 4870,
+        "Name": "谐声先知·康迪亚克",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 896,
+        "Jumptarget": 114193,
+        "MonID": 3847,
+        "Name": "究梦旅人·天循",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 897,
+        "Jumptarget": 114017,
+        "MonID": 3994,
+        "Name": "玄曜·格劳瑞",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 2
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 898,
+        "Jumptarget": 114194,
+        "MonID": 4853,
+        "Name": "纯白朝阳·梅赫维特",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
       }
     ]
   }
