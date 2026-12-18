@@ -1,8 +1,8 @@
 [
   {
     "file": "ActivityCenter.json",
-    "hash": "0a55d3b92c739c4495aafb05ef532417a89a2270e3a6d2a7570d88d12abe780e",
-    "size": 250356
+    "hash": "2a1a9eaa00f6ebb879619d644161661e818f7709efe9ea960b806643fc9b8987",
+    "size": 253105
   },
   {
     "file": "ActivityCenter_bisaifu.json",
@@ -166,13 +166,13 @@
   },
   {
     "file": "achievementbonus.json",
-    "hash": "0ef8e7158b69450b7e3043659ec740980eb34c0c54415476c12b748286cd2ba1",
-    "size": 179323
+    "hash": "02e980fba0f5f538ba1ffa6f34ac4cd79c994ddb40ce2820bc57fb3e61502aed",
+    "size": 179466
   },
   {
     "file": "achievements.json",
-    "hash": "123786504d78e0452c1026ce9c9bce608ce58bce2e163b97b96de2ff6bba5fda",
-    "size": 702331
+    "hash": "c4c7f0bb1986e42d4364422c1ff2523ffe5fc9128181ae275e426deedce7a59e",
+    "size": 702907
   },
   {
     "file": "active_sort.json",
@@ -221,13 +221,13 @@
   },
   {
     "file": "autoOpenPanel.json",
-    "hash": "b8982c8effcd425b4f02f95ce0506494a0fabdd8ab6b12ab566e5e7cb544d72a",
-    "size": 20492
+    "hash": "59674a74c859a3436aa4c0cf472f0fd43b167eca1ad3397cbed157ba20e903ca",
+    "size": 21109
   },
   {
     "file": "autocardBuff.json",
-    "hash": "2a61a0c0329b4603f00f6b12549e18b5a531c3a11f3af4d07a4afc5b8a3a9876",
-    "size": 248446
+    "hash": "506dc3cf7f58899732449e39c8d4ed41ee31bfd26fb0a12fcb0f9248245b664b",
+    "size": 248543
   },
   {
     "file": "autocardCV.json",
@@ -236,8 +236,8 @@
   },
   {
     "file": "autocardContent.json",
-    "hash": "c800b0b0c295084761d2e2031e064f25d9ca57c86289d09726405f7acf9bc844",
-    "size": 350903
+    "hash": "8d19680f13a59d2095f78569ed7cb44e4cf5b188d4a5bc7c4815d9c4f282c422",
+    "size": 350843
   },
   {
     "file": "autocardEffectIconDes.json",
@@ -426,8 +426,8 @@
   },
   {
     "file": "buff.json",
-    "hash": "ea2bce1b24e0e064ba942ad4084b4731ed46445c8ce263b9a3318c606beb3188",
-    "size": 755136
+    "hash": "45d8c096e7ee1ba073d3e9254a2ae267d87f905e8922bcd7949e94b9c210ff6f",
+    "size": 755137
   },
   {
     "file": "channel.json",
@@ -481,18 +481,18 @@
   },
   {
     "file": "effectDes.json",
-    "hash": "d951eaf54ab1c81afe235d0004e1893f706912625a1093838b4d62c134e20fbe",
-    "size": 193173
+    "hash": "4226688e079b4d195026fda6c4db8ee80566d9bafb9686a772db9bb23872faa2",
+    "size": 193433
   },
   {
     "file": "effectIcon.json",
-    "hash": "d2bf9617ffadae17a7c00a6222c1ab607a71f31a1dc44611aa525ed4af738ef2",
-    "size": 1729006
+    "hash": "3400f6f82888df10fefb4b119d46d776f4ce9badf44d512a363b4115166d1d63",
+    "size": 1733157
   },
   {
     "file": "effectInfo.json",
-    "hash": "9e0338e6fba1102d5d6d03cdff52fb6e6d4bfce8bd72f2a7e9bc0df1f40df9d3",
-    "size": 931291
+    "hash": "cf0f12041309d9481203f9c394ac97eb63157e3bf3be15777ae68ef0d669fb04",
+    "size": 931564
   },
   {
     "file": "emoji.json",
@@ -551,8 +551,8 @@
   },
   {
     "file": "guidePetRecommend.json",
-    "hash": "6058942bbb8b7e8f72e942afbb6599f0e9315c4c526911dae9539192b6832401",
-    "size": 370994
+    "hash": "09a726e29e5d524f990d62fc0182ff68c4145ea54bec6461f9359c674a5c4c4d",
+    "size": 372436
   },
   {
     "file": "h5_12th_box.json",
@@ -571,8 +571,8 @@
   },
   {
     "file": "help_tips.json",
-    "hash": "039dbbc167db7558ba1044302386b73d227c5cfebae0503678e9f1524b060491",
-    "size": 359862
+    "hash": "a37dbda6cc9e3086b6030b5ec7f618483b01f701763f66b954e1806b99e3c563",
+    "size": 362080
   },
   {
     "file": "helper.json",
@@ -591,8 +591,8 @@
   },
   {
     "file": "jumptarget.json",
-    "hash": "27349f3fd20844704e06b31b8187ad789ee714a8aa5e6828753e1b189f183dca",
-    "size": 79611
+    "hash": "53dd4e71254dde75bea447a57646f380e1f68e8543a6678854a90472c925f8db",
+    "size": 79934
   },
   {
     "file": "language.json",
@@ -651,8 +651,8 @@
   },
   {
     "file": "monsters.json",
-    "hash": "5034fe3829be5b4f2342e774faa0e9c6cec7dc7117ce8b419ffb818c0b41dcb0",
-    "size": 15610787
+    "hash": "97119b6e0223ab12c2903b25aec868e40ed50b356b05f8e5021780898e0e57e5",
+    "size": 15621631
   },
   {
     "file": "monthpet.json",
@@ -666,8 +666,8 @@
   },
   {
     "file": "moves.json",
-    "hash": "8ed9f4d0db02eac9a97a1b9dd33343a001f8f338785be77154e01d61d4d4eff1",
-    "size": 16335534
+    "hash": "a871df04d6dcda81d6acc79857cfb92b1925279641bca230cb4f6722296a7985",
+    "size": 16347876
   },
   {
     "file": "newBraveChallenge.json",
@@ -691,8 +691,8 @@
   },
   {
     "file": "new_monster_level.json",
-    "hash": "77e63c80a31c37f53468bcf08bb1d5d0fb3cec680300d2ec79a302c13f495ad7",
-    "size": 584259
+    "hash": "a5a2b4d44e4ea26f3a0eed934ef9b339711e9582626515c7d789d1f9373d6073",
+    "size": 586699
   },
   {
     "file": "new_monster_level_bisaifu.json",
@@ -711,8 +711,8 @@
   },
   {
     "file": "new_super_design.json",
-    "hash": "f23de221a263bf0f494d84a3c48f528ed118e1126fcac0a0d0dc51add78774f4",
-    "size": 2164846
+    "hash": "b548c943483a1c8dd6ce0b8e6ee66c52458174b6837399a131b45148ea0ba5c7",
+    "size": 2173114
   },
   {
     "file": "npc.json",
@@ -731,13 +731,13 @@
   },
   {
     "file": "pet_skin.json",
-    "hash": "a32637a96b36ae42ab795be7b4fb3272a7eb42b6909164b239f4c50d3b03d4a7",
-    "size": 330971
+    "hash": "23824c4a9ded720809044dad23922879a100ffff560e5639ce10ca09764d1745",
+    "size": 331360
   },
   {
     "file": "petbook.json",
-    "hash": "e7afc20837d163e52aa0114bc139ba55bd63a3f0fe08ce8219e5bb9afc06c50b",
-    "size": 1252790
+    "hash": "0e20f212efea0cea95fb03635c48e47bb49aabcae2b16072fa36584269462cc5",
+    "size": 1254330
   },
   {
     "file": "privateCostDiamondReward.json",
@@ -766,8 +766,8 @@
   },
   {
     "file": "profilephoto.json",
-    "hash": "d864bbce766306dff7ebbc0d701088dc3636b8b2f18d21535d46d2a5803f0c0a",
-    "size": 124489
+    "hash": "c061087a20fb0b247bb86ca7e95a70b71d65327bfbd5dfd62b09bd7405885e83",
+    "size": 125197
   },
   {
     "file": "pveEnter.json",
@@ -866,8 +866,8 @@
   },
   {
     "file": "skillEffect.json",
-    "hash": "61968c9a8188d0232459da08e7dd6d6111d060730bd954a9bb9333a7cb7e67ff",
-    "size": 1084387
+    "hash": "ee5e4c74cea54dc40ed0ba6c914127c9b1fdec68f90e85c637903e2866cf02fb",
+    "size": 1084726
   },
   {
     "file": "skillTypes.json",
